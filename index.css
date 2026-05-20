@@ -1,0 +1,416 @@
+/* ============================================
+   RISHI'S EPIC HUB — style.css
+   Theme: Dark Luxury Gold
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:wght@300;400;600&family=Cinzel:wght@400;600&display=swap');
+
+:root {
+  --bg:           #080808;
+  --bg-card:      #0e0e0e;
+  --bg-section:   #111111;
+  --gold:         #c9a84c;
+  --gold-light:   #e8c97a;
+  --gold-dark:    #8a6820;
+  --cream:        #f5efe0;
+  --text:         #d4c5a9;
+  --text-muted:   #7a6e5f;
+  --border:       #2a2318;
+  --border-gold:  #3d3020;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, #1a1408 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 100%, #120f04 0%, transparent 50%);
+  color: var(--text);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 19px;
+  font-weight: 300;
+  line-height: 1.75;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--gold-dark); }
+
+/* ── Typography ── */
+h1, h2, h3 {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 4px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  color: var(--gold-light);
+  margin-bottom: 0.6em;
+  position: relative;
+}
+
+h2 {
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+  color: var(--cream);
+  margin-bottom: 0.5em;
+}
+
+h3 {
+  font-size: clamp(1rem, 2vw, 1.4rem);
+  color: var(--gold);
+  margin-bottom: 0.4em;
+  letter-spacing: 3px;
+}
+
+p {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.05rem;
+  color: var(--text);
+  font-weight: 300;
+  margin-bottom: 0.8rem;
+}
+
+b, strong {
+  color: var(--gold-light);
+  font-weight: 600;
+}
+
+/* ── Layout ── */
+body > * {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+/* ── Hero ── */
+body > h1:first-child {
+  text-align: center;
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  color: var(--gold);
+  padding-top: 3rem;
+  letter-spacing: 6px;
+}
+
+body > h1:first-child::after {
+  content: '';
+  display: block;
+  width: 120px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 1rem auto 0;
+}
+
+body > h2:first-of-type,
+body > h3:first-of-type {
+  text-align: center;
+}
+
+body > p:first-of-type {
+  text-align: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border-gold);
+  border-radius: 2px;
+  padding: 1.5rem 2rem;
+  margin: 1.5rem auto;
+  max-width: 780px;
+  position: relative;
+}
+
+body > p:first-of-type::before,
+body > p:first-of-type::after {
+  content: '✦';
+  color: var(--gold);
+  font-size: 0.7rem;
+  position: absolute;
+}
+body > p:first-of-type::before { top: 8px; left: 12px; }
+body > p:first-of-type::after  { bottom: 8px; right: 12px; }
+
+/* ── HR ── */
+hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-dark), var(--gold), var(--gold-dark), transparent);
+  margin: 3rem auto;
+  max-width: 900px;
+  position: relative;
+}
+
+/* ── Links ── */
+a {
+  color: var(--gold);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+a:hover {
+  color: var(--gold-light);
+  border-bottom-color: var(--gold-light);
+}
+
+/* ── Nav list (first ul) ── */
+body > ul:first-of-type {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin: 2rem auto;
+}
+
+body > ul:first-of-type li {
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+body > ul:first-of-type li:hover {
+  background: none;
+  border: none;
+}
+
+body > ul:first-of-type a {
+  display: inline-block;
+  padding: 0.7rem 2rem;
+  border: 1px solid var(--gold-dark);
+  color: var(--gold);
+  font-family: 'Cinzel', serif;
+  font-size: 0.85rem;
+  letter-spacing: 3px;
+  text-decoration: none;
+  border-bottom: none;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+  position: relative;
+}
+
+body > ul:first-of-type a::before,
+body > ul:first-of-type a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  width: 30%;
+  height: 1px;
+  background: var(--gold-dark);
+  transition: width 0.3s;
+}
+body > ul:first-of-type a::before { left: 0; }
+body > ul:first-of-type a::after  { right: 0; }
+
+body > ul:first-of-type a:hover {
+  background: rgba(201,168,76,0.08);
+  color: var(--gold-light);
+  border-color: var(--gold);
+}
+
+body > ul:first-of-type a:hover::before,
+body > ul:first-of-type a:hover::after {
+  width: 50%;
+  background: var(--gold);
+}
+
+/* ── Lists ── */
+ul, ol {
+  padding-left: 1.5rem;
+  margin: 0.8rem 0 1.2rem;
+}
+
+ul li, ol li {
+  margin-bottom: 0.5rem;
+  padding: 0.4rem 0.6rem 0.4rem 0;
+  border-bottom: 1px solid rgba(201,168,76,0.08);
+  transition: color 0.2s;
+}
+
+ul li:hover, ol li:hover {
+  color: var(--cream);
+}
+
+ol li:nth-child(1) { color: #e8c97a; font-weight: 600; }
+ol li:nth-child(2) { color: #c0bfb0; }
+ol li:nth-child(3) { color: #c08b48; }
+
+ul ul li {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  border-bottom: none;
+}
+
+/* ── Images ── */
+img {
+  display: block;
+  max-width: 100%;
+  border-radius: 2px;
+  margin: 1.5rem auto;
+  border: 1px solid var(--border-gold);
+  filter: brightness(0.92) contrast(1.05) sepia(0.1);
+  transition: filter 0.4s, transform 0.4s;
+}
+
+img:hover {
+  filter: brightness(1) contrast(1.05) sepia(0);
+  transform: scale(1.01);
+}
+
+/* ── Definition List ── */
+dl {
+  background: var(--bg-card);
+  border: 1px solid var(--border-gold);
+  border-radius: 2px;
+  padding: 1.8rem;
+  margin: 1rem 0;
+}
+
+dt {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  margin-top: 1.2rem;
+  text-transform: uppercase;
+}
+
+dt:first-child { margin-top: 0; }
+
+dd {
+  color: var(--text);
+  margin-left: 0;
+  padding: 0.5rem 0 1rem;
+  border-bottom: 1px solid var(--border-gold);
+  font-weight: 300;
+}
+
+dd:last-child { border-bottom: none; padding-bottom: 0; }
+
+/* ── Details / Summary ── */
+details {
+  background: var(--bg-card);
+  border: 1px solid var(--border-gold);
+  border-radius: 2px;
+  margin: 0.8rem 0;
+  overflow: hidden;
+  transition: border-color 0.4s;
+}
+
+details[open] {
+  border-color: var(--gold-dark);
+}
+
+summary {
+  font-family: 'Cinzel', serif;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  color: var(--gold);
+  padding: 1.1rem 1.6rem;
+  cursor: pointer;
+  user-select: none;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  transition: background 0.3s, color 0.3s;
+}
+
+summary::-webkit-details-marker { display: none; }
+
+summary::before {
+  content: '◈';
+  font-size: 0.7rem;
+  opacity: 0.6;
+  transition: transform 0.4s, opacity 0.3s;
+}
+
+details[open] summary::before {
+  transform: rotate(45deg);
+  opacity: 1;
+}
+
+summary:hover {
+  background: rgba(201,168,76,0.05);
+  color: var(--gold-light);
+}
+
+details > p,
+details > ul {
+  padding: 1.2rem 1.8rem 1.4rem;
+  border-top: 1px solid var(--border-gold);
+}
+
+details > ul { padding-left: 3rem; }
+
+/* ── Section headings not first ── */
+body > h1:not(:first-child) {
+  text-align: left;
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  color: var(--gold-light);
+  padding-top: 0.3rem;
+}
+
+body > h1:not(:first-child)::before {
+  content: '— ';
+  color: var(--gold-dark);
+  font-size: 0.8em;
+}
+
+/* ── Bottom nav / explore more ── */
+body > ul:last-of-type {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 0.5rem 0 1.5rem;
+}
+
+body > ul:last-of-type li {
+  border: none;
+  padding: 0;
+  color: var(--text-muted);
+  font-family: 'Cinzel', serif;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+}
+
+body > ul:last-of-type li:hover { background: none; color: var(--text-muted); }
+
+/* ── Footer ── */
+body > h2:last-of-type {
+  text-align: center;
+  font-size: 0.8rem;
+  letter-spacing: 4px;
+  color: var(--gold-dark);
+  margin-top: 1.5rem;
+  padding-bottom: 0.5rem;
+}
+
+/* ── Fade in ── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+body > h1 { animation: fadeIn 0.8s ease both; }
+body > h2 { animation: fadeIn 0.8s 0.1s ease both; }
+body > h3 { animation: fadeIn 0.8s 0.15s ease both; }
+body > p  { animation: fadeIn 0.8s 0.2s ease both; }
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  body > ul:first-of-type { flex-direction: column; align-items: center; }
+  h1 { letter-spacing: 2px; }
+}
